@@ -1,0 +1,13 @@
+{
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "entity.name.actor.markdown",
+        "settings": {
+          "foreground": "#00CED1",
+          "fontStyle": "bold"
+        }
+      }
+    ]
+  }
+}

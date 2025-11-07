@@ -1,0 +1,23 @@
+{
+  "name": "markdown-actors",
+  "displayName": "Markdown Actors Syntax",
+  "description": "Syntax highlighting for @actors in Markdown files",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "markdown.actors.injection",
+        "path": "./syntaxes/markdown-actors.json",
+        "injectTo": [
+          "text.html.markdown"
+        ]
+      }
+    ]
+  }
+}
